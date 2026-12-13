@@ -6,7 +6,7 @@
   </a>
 
   <p>
-    <strong>Informatics Engineering Student</strong> specializing in full-stack web engineering, cross-platform mobile development, and applied machine learning.
+    <strong>Informatics Engineering Student</strong> specializing in full-stack web engineering, cross-platform mobile development, and quantitative data analysis.
   </p>
 
   <!-- Primary Action Badges -->
@@ -26,12 +26,14 @@
 
 ### 👨‍💻 About Me
 
-I am an **Informatics Engineering undergraduate** at **Universitas Esa Unggul** with hands-on experience designing end-to-end web applications, cross-platform mobile apps, and predictive data pipelines. My engineering focus centers on clean architecture, responsive user interfaces, and reliable database integration.
+I am an **Informatics Engineering undergraduate** at **Universitas Esa Unggul** with hands-on experience building end-to-end web applications, cross-platform mobile apps, and quantitative data analysis pipelines. My engineering focus centers on clean architecture, responsive interfaces, and reliable database integration.
 
-- 🔭 **Current Focus:** Developing full-stack web applications (**Laravel**, **Next.js**) and cross-platform mobile solutions (**Flutter**).
-- 🧬 **Academic Research:** Student researcher collaborating with faculty on a **Tuberculosis (TBC) Hospital Information System**, aggregating clinical datasets across 7 hospitals.
+- 🔭 **Current Focus:** Developing full-stack web platforms (**Laravel**, **Vite**, **Next.js**) and cross-platform mobile applications (**Flutter**).
+- 🧬 **Ongoing Research & Data Collection:**
+  - Collaborating as a student researcher on a faculty-led **Tuberculosis (TBC) study**, focusing on field data collection and clinical dataset aggregation across 7 hospitals.
+  - Curating primary VOD match telemetry datasets from **MPL Indonesia** for an upcoming **Mobile Legends (MLBB)** predictive modeling study.
 - 🚀 **Availability:** Open to **Software Engineering / Full-Stack Web Developer Internships** starting **February 2027**.
-- ⚡ **Core Interests:** Web Architecture, RESTful APIs, Applied Machine Learning, and Network Infrastructure.
+- ⚡ **Core Interests:** Web Architecture, RESTful APIs, Data Mining, and Network Infrastructure.
 
 ---
 
@@ -44,22 +46,22 @@ I am an **Informatics Engineering undergraduate** at **Universitas Esa Unggul** 
 
 <br />
 
-**Backend, Mobile, AI & Infrastructure**  
+**Backend, Mobile, Data & Version Control**  
 <img src="https://skillicons.dev/icons?i=nodejs,python,postgres,mysql,supabase,firebase,flutter,dart,git,github" alt="Backend and Mobile Stack" />
 
 </div>
 
 ---
 
-### 🚀 Featured Engineering & Research Projects
+### 🚀 Featured Software & Data Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[TBC Hospital Information System](#)** | Faculty-led research system built to digitize and analyze tuberculosis patient records across 7 partner hospitals. | `Laravel` `MySQL` `Data Analysis` |
 | **[PARVE — Valet Parking App](https://github.com/MIKSU995)** | Multi-role mobile application (`Admin`, `Attendant`, `User`) streamlining real-time valet parking operations and ticket tracking. | `Flutter` `Dart` `Supabase` |
 | **[KesempatanKita](https://github.com/MIKSU995)** | Web aggregator curating student internships, scholarships, MBKM programs, and competitions with smart filtering and bookmarks. | `Next.js` `TypeScript` `Tailwind CSS` |
-| **[MLBB 10-Min Match Predictor](https://github.com/MIKSU995)** | Machine learning web app predicting competitive match outcomes at the 10-minute mark using primary VOD telemetry data. | `Python` `Scikit-Learn` `Streamlit` |
-| **[Interactive 3D Portfolio](https://miksu995.github.io/portofolio-/)** | Custom 3D-perspective personal portfolio engineered from scratch without heavy external UI frameworks. | `HTML5` `CSS 3D` `Vanilla JS` |
+| **[Secure Auth Web System](https://github.com/MIKSU995)** | Cryptography authentication web application implementing secure user registration, password hashing, and session handling. | `Python` `HTML` `CSS` `JavaScript` `MySQL` |
+| **[Thesis Readiness Data Mining](https://github.com/MIKSU995)** | Quantitative analysis pipeline evaluating student thesis readiness using Simple Matching Coefficient (SMC) and Jaccard similarity metrics. | `Python` `Google Colab` `Data Mining` |
+| **[Interactive 3D Portfolio](https://miksu995.github.io/portofolio-/)** | Custom 3D-perspective personal portfolio website engineered from scratch without heavy external UI frameworks. | `HTML5` `CSS 3D` `Vanilla JS` |
 
 ---
 
