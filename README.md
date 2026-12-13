@@ -1,27 +1,33 @@
-<!-- Header Wave Banner -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=190&section=header&text=Fahmi%20Hartanto&fontSize=46&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Mobile%20Developer%20%7C%20Informatics%20Engineering&descAlignY=60&descSize=16" alt="Fahmi Hartanto Banner" />
-</div>
-
-<!-- Dynamic Typing & Quick Actions -->
-<div align="center">
-  <a href="https://miksu995.github.io/portofolio-/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Scalable+Web+%26+Cross-Platform+Mobile+Apps;Turning+Clinical+%26+Esports+Telemetry+into+Insights;Open+for+SWE+%2F+Full-Stack+Internship+(Feb+2027)" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <a href="https://miksu995.github.io/portofolio-/">
-      <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
-    </a>
-    <a href="mailto:fahmihartanto6@gmail.com">
-      <img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-    </a>
-    <a href="https://github.com/MIKSU995?tab=repositories">
-      <img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="Repositories" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=MIKSU995&label=VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
-  </p>
-</div>
+<!-- Modern Hero Banner with Profile Photo -->
+<table>
+  <tr>
+    <td width="220" align="center" valign="middle">
+      <img src="./20240801121.jpg" width="180" alt="Fahmi Hartanto" />
+    </td>
+    <td valign="middle">
+      <h1>Hi, I'm Fahmi Hartanto 👋</h1>
+      <p>
+        <strong>Full-Stack Web &amp; Mobile Developer</strong> · Informatics Engineering at <strong>Universitas Esa Unggul</strong>
+      </p>
+      <a href="https://miksu995.github.io/portofolio-/">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&vCenter=true&width=520&lines=Building+Scalable+Web+%26+Mobile+Apps;Clinical+%26+Esports+Data+Analytics;Open+for+Internship+(February+2027)" alt="Typing SVG" />
+      </a>
+      <br />
+      <p>
+        <a href="https://miksu995.github.io/portofolio-/">
+          <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+        </a>
+        <a href="mailto:fahmihartanto6@gmail.com">
+          <img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+        </a>
+        <a href="https://github.com/MIKSU995?tab=repositories">
+          <img src="https://img.shields.io/badge/Repositories-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="Repositories" />
+        </a>
+        <img src="https://komarev.com/ghpvc/?username=MIKSU995&label=VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -159,7 +165,8 @@ const fahmi = {
   </p>
 </div>
 
-<!-- Footer Wave -->
+---
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:38BDF8&height=110&section=footer" alt="Footer Wave" />
+  <sub>Engineered with 💙 by <a href="https://miksu995.github.io/portofolio-/">Fahmi Hartanto</a> · Open for SWE / Full-Stack Internships starting Feb 2027</sub>
 </div>
